@@ -1,0 +1,20 @@
+# Relative paths from the repository root after extracting the Figshare archives.
+data:
+  tdb_dir: data/calphad_tdbs
+  calphad_bank: data/calphad_pretrain/calphad_assessed_trajectories_42653_bank.pt
+  calphad_arrays: data/calphad_pretrain/calphad_assessed_trajectories_42653.npz
+  calphad_meta: data/calphad_pretrain/calphad_assessed_trajectories_42653_meta.jsonl
+  alloyproc_graphs: data/alloyproc/alloyproc_graphs.pt
+  alloyproc_splits: data/alloyproc/alloyproc_splits.json
+  alloyproc_meta: data/alloyproc/alloyproc_feature_metadata.json
+  primary_jsonl: data/alloyproc/alloyproc_curated_primary.jsonl
+  external_jsonl: data/alloyproc/alloyproc_external_prospective_667.jsonl
+
+checkpoints:
+  thermopro_eq_production: checkpoints/thermopro_eq_production.pt
+  thermopro_eq_scaling_full: checkpoints/thermopro_eq_scaling_Nfull.pt
+
+outputs:
+  results_dir: results
+  figures_dir: results/figures
+  source_data_xlsx: results/Source_Data.xlsx

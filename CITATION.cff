@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "ThermoPro: Coupling neural CALPHAD thermodynamics with process graphs for multistage alloy design"
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+authors:
+  - given-names: Congsheng
+    family-names: Xu
+    affiliation: "School of Artificial Intelligence, Hefei Institute of Technology; Institute of Artificial Intelligence, Hefei Comprehensive National Science Center"
+  - given-names: Lixiang
+    family-names: Xu
+    affiliation: "School of Artificial Intelligence, Hefei Institute of Technology"
+  - given-names: Peiyuan
+    family-names: Yu
+    affiliation: "Department of Chemistry and Shenzhen Grubbs Institute, Southern University of Science and Technology"
+license: MIT
+version: 1.0.0
+date-released: "2026-12-29"
+keywords:
+  - CALPHAD
+  - alloys
+  - heat treatment
+  - graph neural networks
+  - thermodynamics
+  - materials informatics
