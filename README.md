@@ -60,7 +60,7 @@ pip install -r requirements.txt
 
 ## Data and Pretrained Checkpoints
 
-The curated datasets, assessed CALPHAD trajectory bank, pretrained `ThermoPro-Eq` weights, and `Source_Data.xlsx` are archived on Figshare (DOI: `<FIGSHARE_DOI_PLACEHOLDER>`).
+The curated datasets, assessed CALPHAD trajectory bank, pretrained `ThermoPro-Eq` weights, and `Source_Data.xlsx` are archived on Figshare (DOI: `10.6084/m9.figshare.35509729`).
 
 After downloading and extracting the Figshare archives into `data/`, `checkpoints/`, and `results/`, the expected layout is:
 
